@@ -1,0 +1,7 @@
+asin,name,my_price,old_price,new_price,change,change_pct,rating,stock,seller,status
+B0DEMO0001,Demo Wireless Earbuds,39.99,42.99,36.99,-6.0,-14.0,4.5,in stock,Demo Seller A,price dropped
+B0DEMO0002,Demo Stainless Bottle 1L,24.95,23.95,22.95,-1.0,-4.2,4.7,in stock,Demo Seller B,price dropped
+B0DEMO0003,Demo LED Desk Lamp,32.5,31.99,34.99,3.0,9.4,4.4,low stock,Demo Seller C,price increased
+B0DEMO0004,Demo Yoga Mat 6mm,27.99,29.99,24.49,-5.5,-18.3,4.6,in stock,Demo Seller D,price dropped
+B0DEMO0005,Demo Phone Stand,16.99,15.99,15.99,0.0,0.0,4.3,out of stock,Demo Seller E,out of stock
+B0DEMO0006,Demo Travel Backpack,54.0,52.0,49.0,-3.0,-5.8,4.8,in stock,Demo Seller F,price dropped

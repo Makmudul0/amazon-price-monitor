@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Competitor Price Monitor Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f4f6f8;color:#17202a}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 18px 44px}h1{margin:0 0 6px;font-size:32px}
+.sub{color:#5d6d7e;margin-bottom:18px}.badge{display:inline-block;background:#fff3cd;border:1px solid #e6c65c;padding:6px 10px;border-radius:999px;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}
+.card{background:white;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.06)}.num{font-size:34px;font-weight:bold}
+table{width:100%;border-collapse:collapse;background:white;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+th,td{padding:13px;text-align:left;border-bottom:1px solid #edf0f2}th{background:#17202a;color:white}small{display:block;color:#7a8794;margin-top:3px}
+.drop{color:#087f3f;font-weight:bold}.up{color:#b42318;font-weight:bold}.pill{background:#eef2f5;padding:5px 8px;border-radius:999px;font-size:13px}
+.alerts{background:white;border-radius:14px;padding:18px;margin-top:18px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+@media(max-width:760px){table{font-size:13px}th,td{padding:9px}}
+</style></head><body><div class="wrap">
+<h1>Amazon Competitor Price Monitor</h1>
+<div class="sub">Price change, stock change and target price alerts in one clean report.</div>
+<span class="badge">Demo data only. Not live Amazon prices.</span>
+<div class="cards">
+<div class="card"><div class="num">6</div>Products tracked</div>
+<div class="card"><div class="num">4</div>Price drops</div>
+<div class="card"><div class="num">5</div>Below your price</div>
+<div class="card"><div class="num">1</div>Out of stock</div>
+</div>
+<table><thead><tr><th>Product</th><th>Your price</th><th>Old price</th><th>New price</th><th>Change</th><th>Rating</th><th>Stock</th><th>Status</th></tr></thead>
+<tbody><tr><td><b>Demo Wireless Earbuds</b><small>B0DEMO0001</small></td><td>$39.99</td><td>$42.99</td><td><b>$36.99</b></td><td class='drop'>-6.00 (-14.0%)</td><td>4.5</td><td>in stock</td><td><span class='pill drop'>price dropped</span></td></tr><tr><td><b>Demo Stainless Bottle 1L</b><small>B0DEMO0002</small></td><td>$24.95</td><td>$23.95</td><td><b>$22.95</b></td><td class='drop'>-1.00 (-4.2%)</td><td>4.7</td><td>in stock</td><td><span class='pill drop'>price dropped</span></td></tr><tr><td><b>Demo LED Desk Lamp</b><small>B0DEMO0003</small></td><td>$32.50</td><td>$31.99</td><td><b>$34.99</b></td><td class='up'>+3.00 (+9.4%)</td><td>4.4</td><td>low stock</td><td><span class='pill up'>price increased</span></td></tr><tr><td><b>Demo Yoga Mat 6mm</b><small>B0DEMO0004</small></td><td>$27.99</td><td>$29.99</td><td><b>$24.49</b></td><td class='drop'>-5.50 (-18.3%)</td><td>4.6</td><td>in stock</td><td><span class='pill drop'>price dropped</span></td></tr><tr><td><b>Demo Phone Stand</b><small>B0DEMO0005</small></td><td>$16.99</td><td>$15.99</td><td><b>$15.99</b></td><td class=''>+0.00 (+0.0%)</td><td>4.3</td><td>out of stock</td><td><span class='pill '>out of stock</span></td></tr><tr><td><b>Demo Travel Backpack</b><small>B0DEMO0006</small></td><td>$54.00</td><td>$52.00</td><td><b>$49.00</b></td><td class='drop'>-3.00 (-5.8%)</td><td>4.8</td><td>in stock</td><td><span class='pill drop'>price dropped</span></td></tr></tbody></table>
+<div class="alerts"><h2>Alerts</h2><ul><li>Demo Wireless Earbuds is now $36.99. Your price is $39.99.</li><li>Demo Stainless Bottle 1L is now $22.95. Your price is $24.95.</li><li>Demo Yoga Mat 6mm is now $24.49. Your price is $27.99.</li><li>Demo Yoga Mat 6mm reached your target price $24.99.</li><li>Demo Phone Stand is now $15.99. Your price is $16.99.</li><li>Demo Phone Stand is out of stock. This may be a chance to raise price or push ads.</li><li>Demo Travel Backpack is now $49.00. Your price is $54.00.</li><li>Demo Travel Backpack reached your target price $49.00.</li></ul></div>
+<p class="sub">Generated 30 Dec 2026, 12:47 PM</p>
+</div></body></html>
